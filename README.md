@@ -1,19 +1,19 @@
-# Hi, I'm Gina!✌️
+# Hi, I'm Gina! 👋
 
-I loveeee data! <3
+I'm currently learning the world of **Data Science**, with a particular interest in understanding human behavior and social phenomena through computational methods.
 
-## 🔧 My Skills
-Here’s what I’ve been learning and working on:  
+### 🛠️ What I've Learned
+- **Programming:** Python, SQL, Java
+- **Data Analysis & Visualization:** Pandas, NumPy, Matplotlib, Seaborn, Power BI
+- **Machine Learning:**
+  - Supervised Learning: Linear Regression, Decision Trees, Random Forest, XGBoost, Naive Bayes
+  - Unsupervised Learning: Clustering, Topic Modelling
+  - Model Evaluation: Cross-validation, MAE, RMSE, MAPE
+- **Statistical Analysis:** SPSS, PLS-SEM
 
-- Data Cleaning & Preprocessing  
-- Exploratory Data Analysis (EDA)  
-- Feature Engineering  
-- Machine Learning (Supervised & Unsupervised)  
-- Data Visualization (Matplotlib, Seaborn, Tableau, Power BI)  
-- SQL & Database Management  
-- Excel & Google Sheets for Analysis & Reporting  
-- Python (Pandas, NumPy, Scikit-learn)
+### 🔍 What I'm Exploring
+- Social Network Analysis (SNA)
+- Natural Language Processing (NLP)
+- Multimodal Analysis
 
-## 🚀 I’m Currently Learning
-- Advanced Machine Learning & AI  
-- Automation & Data Pipelines  
+Find me in future publications!❤️
